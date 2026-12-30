@@ -72,9 +72,9 @@ insert only codes from Zain's own dashboard (Method section 9), clean banners on
 - [ ] Replace placeholder URL with the real Cloudflare Pages URL in canonical, OG/Twitter,
       JSON-LD, sitemap.xml, robots.txt (and cross-links if sibling slugs get suffixes).
 - [ ] Insert Google site-verification meta tag (HTML comment marks the spot; same tag all 7 sites).
-- [ ] Insert real Adsterra banner codes from Zain's dashboard into the 13 slots; verify
-      Approved + Active, clean banners only, never click ads.
 - [ ] Google Stitch design project + Google AI Studio app links saved and given to Zain (Method 2–3).
 - [ ] GitHub repo push, Cloudflare Pages deploy, Search Console property + sitemap + indexing.
 - [ ] Live mobile verification at 390px (buttons, toggle, calculator, ad slots, no overflow).
 - [ ] Re-check consumption preset ranges and example-price labelling at launch.
+
+- Ads implemented locally 2026-12-30: real Adsterra clean banner units (728x90/300x250/320x50/160x600) in all 13 slots via same-origin `ad-frame.html` (key/size whitelist validation). Pending: push, deploy, live verification. Note: Adsterra has no finance category (Other used) and no gambling blocklist control was found; adult ads OFF. Gambling is not claimed blocked.
