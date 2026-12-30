@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generator Fuel Cost Calculator Nigeria — Litres, Hours &amp; Naira</title>
+<meta name="description" content="Free generator fuel cost calculator for Nigeria. Enter your petrol or diesel price per litre, consumption in litres per hour, and hours of use to see cost per hour, day, week and month in naira.">
+<link rel="canonical" href="https://generator-fuel-cost-calculator-nigeria.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Generator Fuel Cost Calculator Nigeria — Litres, Hours &amp; Naira">
+<meta property="og:description" content="Work out what your generator really costs to run: litres and naira per hour, day, week and month, using the fuel price you actually pay.">
+<meta property="og:url" content="https://generator-fuel-cost-calculator-nigeria.pages.dev/">
+<meta property="og:site_name" content="Generator Fuel Cost Calculator Nigeria">
+<meta property="og:image" content="https://generator-fuel-cost-calculator-nigeria.pages.dev/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Generator Fuel Cost Calculator Nigeria — Litres, Hours &amp; Naira">
+<meta name="twitter:description" content="Enter your fuel price and consumption to see generator running cost per hour, day, week and month in naira.">
+<meta name="twitter:image" content="https://generator-fuel-cost-calculator-nigeria.pages.dev/og.svg">
+<!-- TODO: add Google site-verification meta tag here (same tag on all 7 sites) once Search Console property is created. Do not invent a tag. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Cpath d='M22 14h14l6 8v28a4 4 0 0 1-4 4H22a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4z' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M33 26l-6 10h5l-3 9 9-12h-5z' fill='%23fff'/%3E%3C/svg%3E">
+<script>
+(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","name":"Generator Fuel Cost Calculator Nigeria","url":"https://generator-fuel-cost-calculator-nigeria.pages.dev/","logo":"https://generator-fuel-cost-calculator-nigeria.pages.dev/og.svg"},
+{"@type":"WebSite","name":"Generator Fuel Cost Calculator Nigeria","url":"https://generator-fuel-cost-calculator-nigeria.pages.dev/"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://generator-fuel-cost-calculator-nigeria.pages.dev/"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much fuel does a generator use per hour in Nigeria?","acceptedAnswer":{"@type":"Answer","text":"It depends on size, load, model and condition. A small 2.5 kVA petrol generator often uses roughly 0.7 to 1.2 litres per hour at moderate load, while a 10 kVA diesel set may use about 2.0 to 2.2 litres per hour at 75% load. These are estimates only — measure your own generator for a reliable figure."}},
+{"@type":"Question","name":"How do I calculate generator fuel cost per month?","acceptedAnswer":{"@type":"Answer","text":"Litres per month equals consumption in litres per hour multiplied by hours per day multiplied by days per month. Cost per month equals litres per month multiplied by the price you pay per litre."}},
+{"@type":"Question","name":"Why is there no live petrol or diesel price in this calculator?","acceptedAnswer":{"@type":"Answer","text":"Fuel prices change often and vary by location and seller, and there is no free reliable live feed we can honestly label as live. Enter the price per litre you actually pay."}},
+{"@type":"Question","name":"How can I measure my generator's exact consumption?","acceptedAnswer":{"@type":"Answer","text":"Fill the tank to a mark, run the generator normally for a timed period, then refill to the same mark. Litres per hour equals litres used divided by hours run."}},
+{"@type":"Question","name":"Does this calculator include oil and maintenance costs?","acceptedAnswer":{"@type":"Answer","text":"The main result is fuel cost only. You can add an optional monthly oil and maintenance amount and it will be shown separately and added to the monthly total."}}
+]}
+]}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#fff;--fg:#000;--muted:#444;--card:#fff;--line:#000;--soft:#f4f4f4;--btn:#000;--btnfg:#fff;--footer:#000;--footerfg:#fff}
+html[data-theme="dark"]{--bg:#000;--fg:#fff;--muted:#cfcfcf;--card:#0a0a0a;--line:#fff;--soft:#161616;--btn:#fff;--btnfg:#000;--footer:#000;--footerfg:#fff}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;padding-bottom:76px;overflow-x:hidden}
+a{color:var(--fg)}
+:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header.site{border-bottom:2px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:30}
+.bar{display:flex;align-items:center;gap:12px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;min-width:0}
+.logo svg{flex:0 0 auto}
+.logo span{white-space:normal}
+.spacer{flex:1}
+.toggle{min-width:48px;min-height:48px;border:2px solid var(--line);background:var(--bg);color:var(--fg);border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.toggle .sun{display:none}
+html[data-theme="dark"] .toggle .sun{display:block}
+html[data-theme="dark"] .toggle .moon{display:none}
+.ad{margin:18px auto;border:1px dashed var(--muted);background:var(--soft);color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;max-width:100%;overflow:hidden}
+.ad[data-ad-size="728x90"]{width:728px;height:90px}
+.ad[data-ad-size="300x250"]{width:300px;height:250px}
+.ad[data-ad-size="320x50"]{width:320px;height:50px}
+.ad[data-ad-size="160x600"]{width:160px;height:600px}
+@media(max-width:760px){.ad[data-ad-size="728x90"]{width:320px;height:50px}}
+.rail{display:none}
+@media(min-width:1400px){.rail{display:flex;position:fixed;top:110px;z-index:5;margin:0}.rail.left{left:12px}.rail.right{right:12px}}
+.hero{padding:28px 0 8px}
+h1{font-size:clamp(1.7rem,5vw,2.7rem);line-height:1.15;margin:.2em 0}
+.lede{color:var(--muted);font-size:1.05rem;max-width:46em}
+.grid{display:grid;grid-template-columns:1fr;gap:20px;align-items:start}
+@media(min-width:900px){.grid{grid-template-columns:1.15fr .85fr}}
+.card{border:2px solid var(--line);border-radius:18px;padding:20px;background:var(--card)}
+.card h2{margin-top:0}
+.field{margin:0 0 16px}
+label{display:block;font-weight:700;margin-bottom:6px}
+.hint{color:var(--muted);font-size:.9rem;font-weight:400}
+input,select{width:100%;min-height:52px;padding:12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg);font-size:1.05rem}
+.two{display:grid;grid-template-columns:1fr;gap:0 14px}
+@media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.result{position:sticky;top:84px}}
+.big{font-size:clamp(1.9rem,6vw,2.6rem);font-weight:900;line-height:1.1;overflow-wrap:anywhere}
+.rows{margin:16px 0 0;padding:0;list-style:none}
+.rows li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--muted)}
+.rows b{text-align:right;overflow-wrap:anywhere}
+.warn{border:2px solid var(--line);border-radius:12px;padding:12px;margin-top:14px;display:none}
+.formula{background:var(--soft);border-radius:12px;padding:14px;overflow-wrap:anywhere}
+section{padding:26px 0}
+.cards{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+.guide{border:2px solid var(--line);border-radius:16px;padding:18px}
+.steps{counter-reset:step;padding:0;list-style:none;display:grid;gap:14px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{border:2px solid var(--line);border-radius:16px;padding:18px}
+.steps li::before{counter-increment:step;content:counter(step);display:inline-flex;width:36px;height:36px;border-radius:50%;background:var(--btn);color:var(--btnfg);align-items:center;justify-content:center;font-weight:900;margin-bottom:8px}
+details{border:2px solid var(--line);border-radius:14px;padding:6px 16px;margin:12px 0}
+summary{cursor:pointer;font-weight:800;min-height:48px;display:flex;align-items:center}
+footer.site{background:var(--footer);color:var(--footerfg);padding:34px 0 26px;margin-top:30px}
+footer.site a{color:var(--footerfg)}
+.footlogo{display:flex;align-items:center;gap:10px;font-weight:800}
+.cross{padding:0;list-style:none;display:grid;gap:8px}
+@media(min-width:760px){.cross{grid-template-columns:1fr 1fr}}
+.cross a{display:block;padding:10px 0}
+.stickyad{position:fixed;left:50%;transform:translateX(-50%);bottom:8px;z-index:40;margin:0;background:var(--soft)}
+.stickyad button{position:absolute;top:-18px;right:2px;width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer;font-weight:900}
+.small{font-size:.92rem;color:var(--muted)}
+footer.site .small{color:var(--footerfg);opacity:.85}
+img{max-width:100%;height:auto}
+</style>
+</head>
+<body>
+<div class="ad rail left" data-ad-slot="8" data-ad-size="160x600" aria-hidden="true">Advertisement<br>160 × 600</div>
+<div class="ad rail right" data-ad-slot="9" data-ad-size="160x600" aria-hidden="true">Advertisement<br>160 × 600</div>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="./" aria-label="Generator Fuel Cost Calculator Nigeria home">
+      <svg width="42" height="42" viewBox="0 0 64 64" role="img" aria-label="Fuel can logo"><rect width="64" height="64" rx="14" fill="#000" stroke="#fff" stroke-width="2"/><path d="M22 14h14l6 8v28a4 4 0 0 1-4 4H22a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4z" fill="none" stroke="#fff" stroke-width="4"/><path d="M33 26l-6 10h5l-3 9 9-12h-5z" fill="#fff"/></svg>
+      <span>Generator Fuel Cost Calculator Nigeria</span>
+    </a>
+    <div class="spacer"></div>
+    <button class="toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Toggle dark and light theme">
+      <svg class="moon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="currentColor"/></svg>
+      <svg class="sun" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.5 4.5l2 2M17.5 17.5l2 2M19.5 4.5l-2 2M6.5 17.5l-2 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+<main class="wrap">
+  <div class="ad" data-ad-slot="1" data-ad-size="728x90" aria-hidden="true">Advertisement · 728 × 90</div>
+  <div class="hero">
+    <h1>Generator Fuel Cost Calculator Nigeria</h1>
+    <p class="lede">See what your petrol or diesel generator really costs to run — litres and naira per hour, day, week and month. You enter the fuel price you actually pay and your generator's consumption. There is no claimed “live” price, because fuel prices change often and vary by place.</p>
+  </div>
+  <div class="grid">
+    <form class="card" id="calcForm" novalidate>
+      <h2>Your generator and fuel</h2>
+      <p class="hint">Example values are filled in so you can see how it works. Replace them with your own price and consumption — example prices are illustrative, not live prices.</p>
+      <div class="two">
+        <div class="field">
+          <label for="fuelType">Fuel type</label>
+          <select id="fuelType" name="fuelType">
+            <option value="Petrol" selected>Petrol</option>
+            <option value="Diesel">Diesel</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="price">Fuel price (₦ per litre)</label>
+          <input id="price" name="price" type="text" autocomplete="off" inputmode="decimal" min="0" step="any" value="1000">
+        </div>
+      </div>
+      <div class="field">
+        <label for="preset">Consumption preset <span class="hint">(estimate ranges only — your load and model matter)</span></label>
+        <select id="preset" name="preset">
+          <option value="">I will enter my own consumption below</option>
+          <optgroup label="Petrol — estimate at moderate load">
+            <option value="0.75">1–2.2 kVA inverter · about 0.4–1.1 L/hour</option>
+            <option value="0.95">2.5 kVA · about 0.7–1.2 L/hour</option>
+            <option value="1.2">3.5 kVA · about 0.9–1.5 L/hour</option>
+            <option value="1.7">5–5.6 kVA · about 1.4–2.0 L/hour (more at high load)</option>
+            <option value="2.25">7.5 kVA · about 2.0–2.5 L/hour</option>
+          </optgroup>
+          <optgroup label="Diesel — estimate by load">
+            <option value="1.5">10 kVA at 50% load · about 1.4–1.6 L/hour</option>
+            <option value="2.1">10 kVA at 75% load · about 2.0–2.2 L/hour</option>
+            <option value="2.75">10 kVA at 100% load · about 2.6–2.9 L/hour</option>
+            <option value="2.85">20 kVA at 50% load · about 2.7–3.0 L/hour</option>
+            <option value="3.85">20 kVA at 75% load · about 3.5–4.2 L/hour</option>
+            <option value="5.25">20 kVA at 100% load · about 5.1–5.4 L/hour</option>
+            <option value="6.9">50 kVA at 50% load · about 6.8–7.0 L/hour</option>
+            <option value="9.8">50 kVA at 75% load · about 9.6–10.0 L/hour</option>
+            <option value="12.7">50 kVA at 100% load · about 12.4–13.0 L/hour</option>
+          </optgroup>
+        </select>
+        <p class="hint">Choosing a preset fills the middle of the range below. Edit it freely — a preset is never a promise for your generator.</p>
+      </div>
+      <div class="two">
+        <div class="field">
+          <label for="consumption">Consumption (litres per hour)</label>
+          <input id="consumption" name="consumption" type="text" autocomplete="off" inputmode="decimal" min="0" step="any" value="0.9">
+        </div>
+        <div class="field">
+          <label for="hours">Hours of use per day</label>
+          <input id="hours" name="hours" type="text" autocomplete="off" inputmode="decimal" min="0" max="24" step="any" value="6">
+        </div>
+      </div>
+      <div class="two">
+        <div class="field">
+          <label for="days">Days of use per month</label>
+          <input id="days" name="days" type="text" autocomplete="off" inputmode="decimal" min="0" max="31" step="any" value="30">
+        </div>
+        <div class="field">
+          <label for="maintenance">Oil &amp; maintenance (₦ per month, optional)</label>
+          <input id="maintenance" name="maintenance" type="text" autocomplete="off" inputmode="decimal" min="0" step="any" value="0">
+        </div>
+      </div>
+      <div class="two">
+        <div class="field">
+          <label for="loadKw">Average load (kW, optional)</label>
+          <input id="loadKw" name="loadKw" type="text" autocomplete="off" inputmode="decimal" min="0" step="any" value="1.25">
+          <p class="hint">Used only for cost per kWh. Clear it if you do not know your load.</p>
+        </div>
+        <div class="field">
+          <label for="ratedKva">Generator size (kVA, optional)</label>
+          <input id="ratedKva" name="ratedKva" type="text" autocomplete="off" inputmode="decimal" min="0" step="any" value="">
+          <p class="hint">Used only to warn if your load looks too high.</p>
+        </div>
+      </div>
+      <h3>Budget and tank check <span class="hint">(optional)</span></h3>
+      <div class="two">
+        <div class="field">
+          <label for="budget">Fuel budget (₦)</label>
+          <input id="budget" name="budget" type="text" autocomplete="off" inputmode="decimal" min="0" step="any" value="">
+        </div>
+        <div class="field">
+          <label for="tankLitres">Fuel you have (litres)</label>
+          <input id="tankLitres" name="tankLitres" type="text" autocomplete="off" inputmode="decimal" min="0" step="any" value="">
+        </div>
+      </div>
+    </form>
+    <aside class="card result" aria-live="polite">
+      <h2>Your running cost</h2>
+      <p class="hint" id="resultSummary">Fuel cost per month</p>
+      <div class="big" id="costMonth">₦0.00</div>
+      <ul class="rows">
+        <li><span>Cost per hour</span><b id="costHour">₦0.00</b></li>
+        <li><span>Fuel per day</span><b id="litresDay">0.00 L</b></li>
+        <li><span>Cost per day</span><b id="costDay">₦0.00</b></li>
+        <li><span>Cost per week (7 days of use)</span><b id="costWeek">₦0.00</b></li>
+        <li><span>Fuel per month</span><b id="litresMonth">0.00 L</b></li>
+        <li><span>Fuel cost per month</span><b id="fuelMonth">₦0.00</b></li>
+        <li><span>Oil &amp; maintenance per month</span><b id="maintMonth">₦0.00</b></li>
+        <li><span>Total per month</span><b id="totalMonth">₦0.00</b></li>
+        <li><span>Total per year (monthly × 12)</span><b id="costYear">₦0.00</b></li>
+        <li><span>Fuel cost per kWh</span><b id="costKwh">—</b></li>
+        <li><span>Litres your budget buys</span><b id="budgetLitres">—</b></li>
+        <li><span>Running time your budget covers</span><b id="budgetHours">—</b></li>
+        <li><span>Running time from fuel you have</span><b id="tankHours">—</b></li>
+      </ul>
+      <div class="warn" id="warning" role="alert"></div>
+      <p class="formula"><strong>Formula:</strong> cost per hour = litres per hour × ₦ per litre. Litres per month = litres per hour × hours per day × days per month. Cost per month = litres per month × ₦ per litre, plus any maintenance you added.</p>
+    </aside>
+  </div>
+  <div class="ad" data-ad-slot="2" data-ad-size="300x250" aria-hidden="true">Advertisement<br>300 × 250</div>
+  <div class="ad" data-ad-slot="11" data-ad-size="728x90" aria-hidden="true">Advertisement · 728 × 90</div>
+  <section aria-labelledby="guideHeading">
+    <h2 id="guideHeading">Before you trust any consumption figure</h2>
+    <div class="cards">
+      <article class="guide">
+        <h3>Size is not consumption</h3>
+        <p>Two generators with the same kVA rating can burn very different amounts. Load, model, age and maintenance all matter, which is why this calculator asks for litres per hour instead of guessing from size alone.</p>
+      </article>
+      <article class="guide">
+        <h3>Light load can be expensive</h3>
+        <p>Fuel use does not fall in proportion to load. Running a big generator for one fan and a bulb often gives a very poor cost per kWh. Enter your average load above to see that figure.</p>
+      </article>
+      <article class="guide">
+        <h3>Your price, not a “live” price</h3>
+        <p>Petrol and diesel prices differ by state, station and seller, and they change often. The honest figure is the price on your last receipt — enter that.</p>
+      </article>
+    </div>
+  </section>
+  <div class="ad" data-ad-slot="3" data-ad-size="300x250" aria-hidden="true">Advertisement<br>300 × 250</div>
+  <section aria-labelledby="howHeading">
+    <h2 id="howHeading">How it works</h2>
+    <ol class="steps">
+      <li><h3>Enter your fuel price</h3><p>Type the ₦ per litre you actually pay for petrol or diesel. The example price is illustrative only.</p></li>
+      <li><h3>Add consumption and hours</h3><p>Enter litres per hour — measured by you, from your manual, or from a labelled estimate preset — plus hours per day and days per month.</p></li>
+      <li><h3>Read the breakdown</h3><p>See litres and naira per hour, day, week and month instantly, with cost per kWh and budget checks if you filled those in.</p></li>
+    </ol>
+  </section>
+  <div class="ad" data-ad-slot="12" data-ad-size="300x250" aria-hidden="true">Advertisement<br>300 × 250</div>
+  <section aria-labelledby="measureHeading">
+    <h2 id="measureHeading">Measure your own consumption</h2>
+    <p>This is the most reliable figure you can get, and it takes one normal run:</p>
+    <ol>
+      <li>Fill the tank to a mark you can see clearly.</li>
+      <li>Run the generator normally — your usual appliances — and note the start and stop time.</li>
+      <li>Refill to exactly the same mark and note how many litres it took.</li>
+      <li><strong>Litres per hour = litres used ÷ hours run.</strong> Enter that number above.</li>
+    </ol>
+    <p>Example: if refilling took 4.5 litres after 5 hours, consumption is 4.5 ÷ 5 = 0.9 litres per hour. Repeat on a heavy-use day (freezer, pumping machine, air conditioner) to see your high-load figure.</p>
+    <img src="og.svg" alt="Generator fuel cost calculator Nigeria illustration with a fuel can and naira running cost" width="1200" height="630" loading="lazy">
+  </section>
+  <div class="ad" data-ad-slot="4" data-ad-size="728x90" aria-hidden="true">Advertisement · 728 × 90</div>
+  <div class="ad" data-ad-slot="6" data-ad-size="320x50" aria-hidden="true">Advertisement · 320 × 50</div>
+  <section aria-labelledby="faqHeading">
+    <h2 id="faqHeading">Frequently asked questions</h2>
+    <details>
+      <summary>How much fuel does a generator use per hour in Nigeria?</summary>
+      <p>It depends on size, load, model and condition. A small 2.5 kVA petrol generator often uses roughly 0.7 to 1.2 litres per hour at moderate load, while a 10 kVA diesel set may use about 2.0 to 2.2 litres per hour at 75% load. These are estimates only — measure your own generator for a reliable figure.</p>
+    </details>
+    <details>
+      <summary>How do I calculate generator fuel cost per month?</summary>
+      <p>Litres per month equals consumption in litres per hour multiplied by hours per day multiplied by days per month. Cost per month equals litres per month multiplied by the price you pay per litre.</p>
+    </details>
+    <details>
+      <summary>Why is there no live petrol or diesel price in this calculator?</summary>
+      <p>Fuel prices change often and vary by location and seller, and there is no free reliable live feed we can honestly label as live. Enter the price per litre you actually pay.</p>
+    </details>
+    <details>
+      <summary>How can I measure my generator's exact consumption?</summary>
+      <p>Fill the tank to a mark, run the generator normally for a timed period, then refill to the same mark. Litres per hour equals litres used divided by hours run.</p>
+    </details>
+    <details>
+      <summary>Does this calculator include oil and maintenance costs?</summary>
+      <p>The main result is fuel cost only. You can add an optional monthly oil and maintenance amount and it will be shown separately and added to the monthly total.</p>
+    </details>
+  </section>
+  <div class="ad" data-ad-slot="5" data-ad-size="300x250" aria-hidden="true">Advertisement<br>300 × 250</div>
+  <section aria-labelledby="sourcesHeading">
+    <h2 id="sourcesHeading">Sources and further reading</h2>
+    <p>Consumption ranges on this page are planning estimates synthesised from manufacturer and retailer specifications. Your generator manual and your own measured use are the reliable figures.</p>
+    <ul>
+      <li><a href="https://honda.co.uk/content/dam/local/uk/brochures/industrial/EU22i%20Generator%20Launch%20Leaflet.pdf" target="_blank" rel="noopener">Honda EU22i generator leaflet (tank size and runtime by load)</a></li>
+      <li><a href="https://sepehrdiesel.com/wp-content/uploads/2020/02/SHE7600.pdf" target="_blank" rel="noopener">Elemax SH7600EX specification sheet</a></li>
+      <li><a href="https://kara.com.ng/sumec-firman-generator-spg-3000e2" target="_blank" rel="noopener">Sumec Firman SPG3000E2 listing (note: published consumption claims conflict)</a></li>
+      <li><a href="https://skyweb.com.ng/how-much-fuel-does-a-generator-consume-per-hour/" target="_blank" rel="noopener">Generator fuel consumption planning guide</a></li>
+      <li><a href="https://www.odmach.com/diesel-generator-fuel-consumption-per-hour.html" target="_blank" rel="noopener">Diesel generator fuel consumption per hour by size and load</a></li>
+    </ul>
+    <p class="small"><strong>Disclaimer:</strong> Fuel prices change often and vary by location — enter what you actually pay per litre. Consumption presets are estimates; your generator's manual and your own measured use are the reliable figures. Fuel cost only unless you add maintenance. This calculator is for budgeting and does not replace your generator manual or a qualified technician's advice. Never refuel a hot or running generator. Sources and estimate ranges checked 30 December 2026.</p>
+  </section>
+  <div class="ad" data-ad-slot="13" data-ad-size="320x50" aria-hidden="true">Advertisement · 320 × 50</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="footlogo">
+      <svg width="42" height="42" viewBox="0 0 64 64" role="img" aria-label="Fuel can logo"><rect width="64" height="64" rx="14" fill="#fff" stroke="#000" stroke-width="2"/><path d="M22 14h14l6 8v28a4 4 0 0 1-4 4H22a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4z" fill="none" stroke="#000" stroke-width="4"/><path d="M33 26l-6 10h5l-3 9 9-12h-5z" fill="#000"/></svg>
+      <span>Generator Fuel Cost Calculator Nigeria</span>
+    </div>
+    <div class="ad" data-ad-slot="7" data-ad-size="728x90" aria-hidden="true">Advertisement · 728 × 90</div>
+    <h2>More Nigeria calculators</h2>
+    <nav aria-label="Other Nigeria calculators">
+      <ul class="cross">
+        <li><a href="https://paye-calculator-nigeria.pages.dev/" rel="noopener">PAYE Calculator Nigeria</a></li>
+        <li><a href="https://electricity-bill-calculator-nigeria.pages.dev/" rel="noopener">Electricity Bill Calculator Nigeria</a></li>
+        <li><a href="https://salary-calculator-nigeria.pages.dev/" rel="noopener">Salary Calculator Nigeria</a></li>
+        <li><a href="https://loan-calculator-nigeria.pages.dev/" rel="noopener">Loan Calculator Nigeria</a></li>
+        <li><a href="https://vat-calculator-nigeria.pages.dev/" rel="noopener">VAT Calculator Nigeria</a></li>
+        <li><a href="https://rent-calculator-nigeria.pages.dev/" rel="noopener">Rent Calculator Nigeria</a></li>
+      </ul>
+    </nav>
+    <p class="small">Free budgeting tool. Your inputs stay in your browser — nothing you type is stored or sent anywhere. Only your light/dark theme choice is saved on this device.</p>
+  </div>
+</footer>
+<div class="ad stickyad" data-ad-slot="10" data-ad-size="320x50" id="stickyAd" aria-label="Advertisement">
+  <span>Advertisement · 320 × 50</span>
+  <button type="button" id="stickyClose" aria-label="Close advertisement">×</button>
+</div>
+<script>
+(function(){
+"use strict";
+function num(id){var el=document.getElementById(id);if(!el)return 0;var v=parseFloat(String(el.value).replace(/,/g,""));return isFinite(v)?v:0;}
+function clamp(v,min,max){return Math.min(max,Math.max(min,v));}
+function compute(i){
+  var price=Math.max(0,i.price||0);
+  var lph=Math.max(0,i.consumption||0);
+  var hours=clamp(i.hours||0,0,24);
+  var days=clamp(i.days||0,0,31);
+  var maint=Math.max(0,i.maintenance||0);
+  var load=Math.max(0,i.loadKw||0);
+  var budget=Math.max(0,i.budget||0);
+  var tank=Math.max(0,i.tankLitres||0);
+  var costHour=lph*price;
+  var litresDay=lph*hours;
+  var costDay=litresDay*price;
+  var litresMonth=litresDay*days;
+  var fuelMonth=litresMonth*price;
+  var totalMonth=fuelMonth+maint;
+  return {
+    costHour:costHour,
+    litresDay:litresDay,
+    costDay:costDay,
+    costWeek:costDay*7,
+    litresMonth:litresMonth,
+    fuelMonth:fuelMonth,
+    maintMonth:maint,
+    totalMonth:totalMonth,
+    costYear:totalMonth*12,
+    costKwh:load>0?costHour/load:null,
+    budgetLitres:price>0&&budget>0?budget/price:null,
+    budgetHours:price>0&&budget>0&&lph>0?(budget/price)/lph:null,
+    tankHours:lph>0&&tank>0?tank/lph:null
+  };
+}
+window.__generatorCalc=compute;
+var fmtN=new Intl.NumberFormat("en-NG",{minimumFractionDigits:2,maximumFractionDigits:2});
+function money(v){return "₦"+fmtN.format(v);}
+function litres(v){return fmtN.format(v)+" L";}
+function set(id,text){document.getElementById(id).textContent=text;}
+function render(){
+  var r=compute({
+    price:num("price"),consumption:num("consumption"),hours:num("hours"),
+    days:num("days"),maintenance:num("maintenance"),loadKw:num("loadKw"),
+    budget:num("budget"),tankLitres:num("tankLitres")
+  });
+  var fuel=document.getElementById("fuelType").value;
+  set("resultSummary",fuel+" cost per month (fuel only)");
+  set("costMonth",money(r.fuelMonth));
+  set("costHour",money(r.costHour));
+  set("litresDay",litres(r.litresDay));
+  set("costDay",money(r.costDay));
+  set("costWeek",money(r.costWeek));
+  set("litresMonth",litres(r.litresMonth));
+  set("fuelMonth",money(r.fuelMonth));
+  set("maintMonth",money(r.maintMonth));
+  set("totalMonth",money(r.totalMonth));
+  set("costYear",money(r.costYear));
+  set("costKwh",r.costKwh===null?"—":money(r.costKwh)+" / kWh");
+  set("budgetLitres",r.budgetLitres===null?"—":litres(r.budgetLitres));
+  set("budgetHours",r.budgetHours===null?"—":fmtN.format(r.budgetHours)+" hours");
+  set("tankHours",r.tankHours===null?"—":fmtN.format(r.tankHours)+" hours");
+  var warnings=[];
+  if(num("hours")>24)warnings.push("Hours per day cannot be more than 24, so 24 was used.");
+  if(num("days")>31)warnings.push("Days per month cannot be more than 31, so 31 was used.");
+  if(num("price")<=0)warnings.push("Enter the fuel price you pay per litre to see naira costs.");
+  if(num("consumption")<=0)warnings.push("Enter consumption in litres per hour, or choose an estimate preset.");
+  var kva=num("ratedKva"),load=num("loadKw");
+  if(kva>0&&load>kva*0.8)warnings.push("Your average load looks higher than this generator size can comfortably carry (rough guide: rated kW is about kVA × 0.8). Check the nameplate and avoid overloading.");
+  var w=document.getElementById("warning");
+  if(warnings.length){w.textContent=warnings.join(" ");w.style.display="block";}
+  else{w.textContent="";w.style.display="none";}
+}
+var form=document.getElementById("calcForm");
+form.addEventListener("input",render);
+form.addEventListener("change",render);
+form.addEventListener("submit",function(e){e.preventDefault();render();});
+document.getElementById("preset").addEventListener("change",function(){
+  if(this.value){document.getElementById("consumption").value=this.value;render();}
+});
+document.getElementById("themeToggle").addEventListener("click",function(){
+  var next=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";
+  document.documentElement.setAttribute("data-theme",next);
+  try{localStorage.setItem("theme",next);}catch(e){} this.setAttribute('aria-pressed',next==='dark'?'true':'false');
+});
+document.getElementById("stickyClose").addEventListener("click",function(){
+  document.getElementById("stickyAd").style.display="none";
+  document.body.style.paddingBottom="0";
+});
+document.getElementById('themeToggle').setAttribute('aria-pressed',document.documentElement.getAttribute('data-theme')==='dark'?'true':'false');
+render();
+})();
+</script>
+</body>
+</html>

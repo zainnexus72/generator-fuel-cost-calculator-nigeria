@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://generator-fuel-cost-calculator-nigeria.pages.dev/sitemap.xml
